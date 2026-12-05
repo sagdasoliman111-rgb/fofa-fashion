@@ -425,6 +425,20 @@ footer > p {
         padding: 25px;
         gap: 25px;
     }
+    /* SHOPPING CART COUNT */
+#cart-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gold);
+    color: var(--black);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: 4px;
+    vertical-align: middle;
+}
 
     nav.active {
         display: flex;
