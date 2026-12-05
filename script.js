@@ -4,11 +4,13 @@ function toggleMenu() {
     const nav = document.getElementById("nav");
     nav.classList.toggle("active");
 }
-
 function addToBag(productName) {
-    cartCount++;
+    const counter = document.getElementById("cart-count");
 
-    document.getElementById("cart-count").textContent = cartCount;
+    let currentCount = Number(counter.textContent);
+    currentCount++;
+
+    counter.textContent = currentCount;
 
     alert(productName + " added to your bag!");
 }
