@@ -505,3 +505,73 @@ footer > p {
         height: 350px;
     }
 }
+
+/* SHOPPING CART DESIGN */
+
+.cart {
+    background: #f8f5f0;
+    padding: 70px 8%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.cart h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+#cart-items {
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 12px;
+    border: 1px solid #e8dfd2;
+}
+
+.cart-item p {
+    margin: 0;
+    color: #333;
+}
+
+.cart-item button,
+.cart > button {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.cart-item button:hover,
+.cart > button:hover {
+    background: #b99a68;
+}
+
+.cart h3 {
+    font-size: 22px;
+    margin: 25px 0;
+    color: #222;
+}
+
+@media (max-width: 600px) {
+    .cart {
+        padding: 50px 5%;
+    }
+
+    .cart-item {
+        flex-direction: column;
+    }
+}
