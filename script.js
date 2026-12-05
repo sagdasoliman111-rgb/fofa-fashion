@@ -71,6 +71,13 @@ function removeFromBag(index) {
     updateCart();
 }
 
+function clearCart() {
+    cartItems = [];
+
+    localStorage.setItem("cartItems", JSON.stringify(cartItems));
+
+    updateCart();
+}
 function openCart(event) {
     event.preventDefault();
     document.getElementById("cart").scrollIntoView({
