@@ -1,3 +1,4 @@
+let cartCount = 0;
 
 function toggleMenu() {
     const nav = document.getElementById("nav");
@@ -5,6 +6,10 @@ function toggleMenu() {
 }
 
 function addToBag(productName) {
+    cartCount++;
+
+    document.getElementById("cart-count").textContent = cartCount;
+
     alert(productName + " added to your bag!");
 }
 
