@@ -1,16 +1,21 @@
-let cartCount = 0;
+
+let cartCount = Number(localStorage.getItem("cartCount")) || 0;
+
+function updateCartCount() {
+    document.getElementById("cart-count").textContent = cartCount;
+}
 
 function toggleMenu() {
     const nav = document.getElementById("nav");
     nav.classList.toggle("active");
 }
+
 function addToBag(productName) {
-    const counter = document.getElementById("cart-count");
+    cartCount++;
 
-    let currentCount = Number(counter.textContent);
-    currentCount++;
+    localStorage.setItem("cartCount", cartCount);
 
-    counter.textContent = currentCount;
+    updateCartCount();
 
     alert(productName + " added to your bag!");
 }
@@ -25,3 +30,5 @@ function subscribe(event) {
 
     document.getElementById("email").value = "";
 }
+
+document.addEventListener("DOMContentLoaded", updateCartCount);
