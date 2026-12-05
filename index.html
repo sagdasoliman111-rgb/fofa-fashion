@@ -4,16 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FOFA | Women's Fashion</title>
+
+    <title>FOFA | Luxury Women's Fashion</title>
+
     <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <!-- Navigation -->
+    <!-- HEADER -->
     <header>
-        <a href="#" class="logo">FOFA<span>.</span></a>
+        <a href="#home" class="logo">FOFA<span>.</span></a>
 
         <nav id="nav">
             <a href="#home">Home</a>
@@ -22,32 +28,48 @@
             <a href="#contact">Contact</a>
         </nav>
 
-      <div class="header-icons">
-    <a href="#collection">♡</a>
- <a href="#cart" id="cart-link" onclick="openCart(event)">
-        🛍 <span id="cart-count">0</span>
-    </a>
-    <button class="menu-btn" onclick="toggleMenu()">☰</button>
-</div>
+        <div class="header-icons">
+            <a href="#wishlist" aria-label="Wishlist">♡</a>
+
+            <a href="#cart" id="cart-link" onclick="openCart(event)">
+                🛍 <span id="cart-count">0</span>
+            </a>
+
+            <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle menu">
+                ☰
+            </button>
+        </div>
     </header>
 
-    <!-- Hero -->
+
+    <!-- HERO -->
     <section class="hero" id="home">
         <div class="hero-content">
             <p class="subtitle">THE ART OF ELEGANCE</p>
+
             <h1>Elegance is<br>an attitude.</h1>
+
             <p class="hero-text">
                 Discover timeless pieces designed
                 for the modern woman.
             </p>
-            <a href="#collection" class="btn">EXPLORE COLLECTION</a>
+
+            <a href="#collection" class="btn">
+                EXPLORE COLLECTION
+            </a>
         </div>
     </section>
 
-    <!-- Categories -->
+
+    <!-- CATEGORIES -->
     <section class="categories">
+
         <div class="category">
-            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700" alt="Women's dresses">
+            <img
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900"
+                alt="Women's dresses"
+            >
+
             <div class="category-text">
                 <h2>Dresses</h2>
                 <a href="#collection">DISCOVER →</a>
@@ -55,110 +77,309 @@
         </div>
 
         <div class="category">
-            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Women's outfits">
+            <img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
+                alt="Women's fashion outfits"
+            >
+
             <div class="category-text">
                 <h2>New Season</h2>
                 <a href="#collection">DISCOVER →</a>
             </div>
         </div>
+
     </section>
 
-    <!-- Collection -->
+
+    <!-- COLLECTION -->
     <section class="collection" id="collection">
+
         <div class="section-heading">
             <p>CURATED FOR YOU</p>
             <h2>New Arrivals</h2>
             <span></span>
+            <p class="collection-description">
+                Discover our exclusive selection of timeless pieces.
+            </p>
         </div>
+
 
         <div class="products">
 
+            <!-- PRODUCT 1 -->
             <div class="product">
+
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700" alt="Elegant black dress">
+                    <img
+                        src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700"
+                        alt="Elegant Evening Dress"
+                    >
+
                     <span class="tag">NEW</span>
                 </div>
+
                 <h3>Elegant Evening Dress</h3>
-                <p>$89.00</p>
-                <button class="add-btn" onclick="addToBag('Elegant Evening Dress')">ADD TO BAG</button>
+                <p class="product-price">$89.00</p>
+
+                <button class="add-btn" onclick="openProduct(0)">
+                    VIEW DETAILS
+                </button>
+
             </div>
 
+
+            <!-- PRODUCT 2 -->
             <div class="product">
+
                 <div class="product-image">
-                   <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Fashion outfit">
+                    <img
+                        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+                        alt="Classic Fashion Look"
+                    >
                 </div>
+
                 <h3>Classic Fashion Look</h3>
-                <p>$75.00</p>
-                <button class="add-btn" onclick="addToBag('Classic Fashion Look')">ADD TO BAG</button>
+                <p class="product-price">$75.00</p>
+
+                <button class="add-btn" onclick="openProduct(1)">
+                    VIEW DETAILS
+                </button>
+
             </div>
 
+
+            <!-- PRODUCT 3 -->
             <div class="product">
+
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=700" alt="Women's jacket">
+                    <img
+                        src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=700"
+                        alt="Modern Luxury Jacket"
+                    >
+
                     <span class="tag">TRENDING</span>
                 </div>
+
                 <h3>Modern Luxury Jacket</h3>
-                <p>$120.00</p>
-                <button class="add-btn" onclick="addToBag('Modern Luxury Jacket')">ADD TO BAG</button>
+                <p class="product-price">$120.00</p>
+
+                <button class="add-btn" onclick="openProduct(2)">
+                    VIEW DETAILS
+                </button>
+
             </div>
 
+
+            <!-- PRODUCT 4 -->
             <div class="product">
+
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700" alt="Luxury handbag">
+                    <img
+                        src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700"
+                        alt="Golden Touch Bag"
+                    >
                 </div>
+
                 <h3>Golden Touch Bag</h3>
-                <p>$95.00</p>
-                <button class="add-btn" onclick="addToBag('Golden Touch Bag')">ADD TO BAG</button>
+                <p class="product-price">$95.00</p>
+
+                <button class="add-btn" onclick="openProduct(3)">
+                    VIEW DETAILS
+                </button>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- About -->
+
+    <!-- PRODUCT DETAILS MODAL -->
+    <div class="product-modal" id="product-modal" aria-hidden="true">
+
+        <div class="product-modal-content">
+
+            <button
+                class="close-modal"
+                onclick="closeProduct()"
+                aria-label="Close product details"
+            >
+                &times;
+            </button>
+
+            <div class="product-details">
+
+                <div class="details-image">
+                    <img id="detail-image" src="" alt="Selected product">
+                </div>
+
+                <div class="details-info">
+
+                    <p class="details-subtitle">FOFA EXCLUSIVE COLLECTION</p>
+
+                    <h2 id="detail-name">Product Name</h2>
+
+                    <p class="details-price" id="detail-price">$0.00</p>
+
+                    <p class="details-description" id="detail-description">
+                        Discover timeless elegance with FOFA.
+                    </p>
+
+
+                    <!-- SIZE -->
+                    <div class="option-group" id="size-group">
+                        <label for="product-size">Select Size</label>
+
+                        <select id="product-size">
+                            <option value="">Choose your size</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                            <option value="XL">Extra Large (XL)</option>
+                        </select>
+                    </div>
+
+
+                    <!-- COLOR -->
+                    <div class="option-group">
+                        <label for="product-color">Select Color</label>
+
+                        <select id="product-color">
+                            <option value="">Choose a color</option>
+                            <option value="Black">Black</option>
+                            <option value="White">White</option>
+                            <option value="Beige">Beige</option>
+                            <option value="Brown">Brown</option>
+                        </select>
+                    </div>
+
+
+                    <!-- QUANTITY -->
+                    <div class="option-group">
+                        <label for="product-quantity">Quantity</label>
+
+                        <input
+                            type="number"
+                            id="product-quantity"
+                            min="1"
+                            max="10"
+                            value="1"
+                        >
+                    </div>
+
+
+                    <button
+                        class="modal-add-btn"
+                        onclick="addSelectedProduct()"
+                    >
+                        ADD TO BAG
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ABOUT -->
     <section class="about" id="about">
+
         <div class="about-image">
-            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900" alt="Fashion model">
+            <img
+                src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900"
+                alt="FOFA fashion collection"
+            >
         </div>
 
         <div class="about-content">
+
             <p>OUR PHILOSOPHY</p>
+
             <h2>Beauty in<br>every detail.</h2>
+
             <span></span>
+
             <p>
-                At ÉLORA, we believe fashion is more than
-                clothing. It is a reflection of confidence,
-                individuality and timeless beauty.
+                At FOFA, we believe fashion is more than clothing.
+                It is a reflection of confidence, individuality
+                and timeless beauty.
             </p>
-            <a href="#contact" class="btn">DISCOVER OUR STORY</a>
+
+            <a href="#collection" class="btn">
+                DISCOVER OUR COLLECTION
+            </a>
+
         </div>
+
     </section>
 
-    <!-- Newsletter -->
+
+    <!-- NEWSLETTER -->
     <section class="newsletter" id="contact">
+
         <p>STAY IN STYLE</p>
+
         <h2>Join the FOFA world.</h2>
-        <p>Get exclusive updates and discover our latest collections.</p>
+
+        <p>
+            Get exclusive updates and discover our latest collections.
+        </p>
 
         <form onsubmit="subscribe(event)">
-            <input type="email" id="email" placeholder="Your email address" required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your email address"
+                required
+            >
+
             <button type="submit">SUBSCRIBE</button>
+
         </form>
+
         <p id="message"></p>
+
     </section>
-<!-- Shopping Cart -->
-<section class="cart" id="cart">
-    <h2>My Shopping Bag 🛍</h2>
 
-    <div id="cart-items">
-        Your bag is empty.
-    </div>
 
-    <h3>Total: $<span id="cart-total">0.00</span></h3>
-    <button onclick="clearCart()">CLEAR CART</button>
-</section>
-    <!-- Footer -->
+    <!-- SHOPPING CART -->
+    <section class="cart" id="cart">
+
+        <div class="section-heading">
+            <p>YOUR SELECTION</p>
+            <h2>My Shopping Bag</h2>
+            <span></span>
+        </div>
+
+        <div id="cart-items">
+            Your bag is empty.
+        </div>
+
+        <div class="cart-summary">
+
+            <h3>
+                Total:
+                $<span id="cart-total">0.00</span>
+            </h3>
+
+            <button onclick="clearCart()" class="clear-cart-btn">
+                CLEAR CART
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
     <footer>
-        <a href="#" class="logo">FOFA<span>.</span></a>
+
+        <a href="#home" class="logo">FOFA<span>.</span></a>
+
         <p>Elegance never goes out of style.</p>
 
         <div class="socials">
@@ -170,8 +391,12 @@
         <div class="copyright">
             © 2026 FOFA. All Rights Reserved.
         </div>
+
     </footer>
 
+
     <script src="script.js"></script>
+
 </body>
 </html>
+
